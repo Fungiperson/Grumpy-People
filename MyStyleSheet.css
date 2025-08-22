@@ -1,0 +1,47 @@
+body {
+ background-color: purple;
+ font-family: "Times New Roman", Times, serif;
+ font-size: 12pt;
+ color: #FFFF00; /* Dark maroon for body text */
+ text-align: center; /* Keeps paragraph center-alligned */
+}
+h1 {
+ display: inline-block; /* Shrinks width to fit text */
+ background-color: lightblue; /* Background only around text */
+ font-size: 32pt;
+ color:red; /* Bright red text */
+ padding: 5px 10px; /* Space around the text */
+ margin: 20px auto; /* Centers the h1 horizontally */
+ text-align: center; /* Centers text inside the h1 box */
+ }
+h2 {
+ text-align: left; /* Keeps paragraphs left-aligned */
+ background-color: #800000; /* maroon for body text */
+ color: #FFFF00; /* yellow text */
+}
+ p{
+ font-family: "Times New Roman", Times, serif;
+ font-size: 12pt; /* or 12px depending on requirement */
+ color: black;
+ text-align: left;
+ }
+
+ p.shrt {
+ display: inline-block; /* Shrinks width to fit content */
+ background-color: lightyellow; /* Optional: highlight it */
+ width: 600px; /*fixed width of container */
+ padding: 5px 10px; /* Optional spacing around text */
+ margin: 10px 0;
+ text-align: center;
+ }
+ .row {
+  display:flex; /* enables horizontal layout */
+ }
+li
+{
+  text-align: left;
+}
+a
+{
+
+}
